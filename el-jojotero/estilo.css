@@ -163,7 +163,7 @@ section div{
 .zonas-kids h3{
     font-size: 28px;
 }
-@media (max-width: 1280px){
+@media (max-width: 900px){
     .navegacion{
         display: none;
     }
